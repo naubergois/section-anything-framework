@@ -1,0 +1,366 @@
+{
+  "pdf": "/Volumes/NAUBER/pesquisas-borda/section-anything-framework/data/progit.pdf",
+  "n_paginas": 501,
+  "perguntas": [
+    {
+      "qid": "progit-rerere",
+      "pergunta": "How does git rerere reuse recorded merge conflict resolution?",
+      "consulta": "How does git rerere reuse recorded merge conflict resolution?",
+      "quote": "Rerere stands for “reuse recorded resolution” — it’s a way of shortcutting manual conflict resolution.",
+      "full_passage": "Rerere stands for “reuse recorded resolution” — it’s a way of shortcutting manual conflict resolution.",
+      "page_phys_real": 168,
+      "page_label_real": "162"
+    },
+    {
+      "qid": "progit-rebasing",
+      "pergunta": "How does git rebase move commits onto another branch?",
+      "consulta": "How does git rebase move commits onto another branch?",
+      "quote": "The Basic Rebase If you go back to an earlier example from Basic Merging, you can see that you diverged your work and made commits on",
+      "full_passage": "The Basic Rebase If you go back to an earlier example from Basic Merging, you can see that you diverged your work and made commits on two different branches.",
+      "page_phys_real": 101,
+      "page_label_real": "95"
+    },
+    {
+      "qid": "progit-stash",
+      "pergunta": "How does git stash save changes in progress so you can switch branches?",
+      "consulta": "How does git stash save changes in progress so you can switch branches?",
+      "quote": "Stashing Your Work To demonstrate stashing, you’ll go into your project and start working on a couple of files and possibly stage one",
+      "full_passage": "Stashing Your Work To demonstrate stashing, you’ll go into your project and start working on a couple of files and possibly stage one of the changes.",
+      "page_phys_real": 236,
+      "page_label_real": "230"
+    },
+    {
+      "qid": "progit-reflog",
+      "pergunta": "Where does the reflog record commits that moved the branch head?",
+      "consulta": "Where does the reflog record commits that moved the branch head?",
+      "quote": "git reflog The git reflog command goes through a log of where all the heads of your branches have been as you work to find commits you",
+      "full_passage": "git reflog The git reflog command goes through a log of where all the heads of your branches have been as you work to find commits you may have lost through rewriting histories.",
+      "page_phys_real": 497,
+      "page_label_real": "491"
+    },
+    {
+      "qid": "progit-submodule",
+      "pergunta": "How do submodules reference a specific commit of another repository?",
+      "consulta": "How do submodules reference a specific commit of another repository?",
+      "quote": "fail if the superproject references a submodule commit that is not found in the submodule remote locally configured in your repository.",
+      "full_passage": "fail if the superproject references a submodule commit that is not found in the submodule remote locally configured in your repository.",
+      "page_phys_real": 313,
+      "page_label_real": "307"
+    },
+    {
+      "qid": "progit-bisect",
+      "pergunta": "How does git bisect search for the commit that introduced a bug?",
+      "consulta": "How does git bisect search for the commit that introduced a bug?",
+      "quote": "git bisect The git bisect tool is an incredibly helpful debugging tool used to find which specific commit was the first one to",
+      "full_passage": "git bisect The git bisect tool is an incredibly helpful debugging tool used to find which specific commit was the first one to introduce a bug or problem by doing an automatic binary search.",
+      "page_phys_real": 494,
+      "page_label_real": "488"
+    },
+    {
+      "qid": "progit-hook",
+      "pergunta": "What does a pre-commit hook script run before a commit is accepted?",
+      "consulta": "What does a pre-commit hook script run before a commit is accepted?",
+      "quote": "You may even want to add a pre-receive hook that checks each commit message for a git-svn-id and rejects pushes that contain commits",
+      "full_passage": "You may even want to add a pre-receive hook that checks each commit message for a git-svn-id and rejects pushes that contain commits without it.",
+      "page_phys_real": 383,
+      "page_label_real": "377"
+    },
+    {
+      "qid": "progit-refspec",
+      "pergunta": "How does a refspec map source and destination branch names?",
+      "consulta": "How does a refspec map source and destination branch names?",
+      "quote": "The Refspec Throughout this book, we’ve used simple mappings from remote branches to local references, but they can be more complex.",
+      "full_passage": "The Refspec Throughout this book, we’ve used simple mappings from remote branches to local references, but they can be more complex.",
+      "page_phys_real": 438,
+      "page_label_real": "432"
+    },
+    {
+      "qid": "progit-credential",
+      "pergunta": "How does the credential helper store passwords for HTTPS remotes?",
+      "consulta": "How does the credential helper store passwords for HTTPS remotes?",
+      "quote": "When saving credentials, Git will send the username and password to all of the helpers in the list, and they can choose what to do",
+      "full_passage": "When saving credentials, Git will send the username and password to all of the helpers in the list, and they can choose what to do with them.",
+      "page_phys_real": 337,
+      "page_label_real": "331"
+    },
+    {
+      "qid": "progit-cherry-pick",
+      "pergunta": "How do you apply a single commit with git cherry-pick?",
+      "consulta": "How do you apply a single commit with git cherry-pick?",
+      "quote": "Example history before a cherry-pick If you want to pull commit e43a6 into your master branch, you can run: $ git cherry-pick e43a6",
+      "full_passage": "Example history before a cherry-pick If you want to pull commit e43a6 into your master branch, you can run: $ git cherry-pick e43a6 Finished one cherry-pick.",
+      "page_phys_real": 167,
+      "page_label_real": "161"
+    },
+    {
+      "qid": "progit-blame",
+      "pergunta": "How can git blame show the author of each line of a file?",
+      "consulta": "How can git blame show the author of each line of a file?",
+      "quote": "So if you see that a method in your code is buggy, you can annotate the file with git blame to determine which commit was responsible",
+      "full_passage": "So if you see that a method in your code is buggy, you can annotate the file with git blame to determine which commit was responsible for the introduction of that line.",
+      "page_phys_real": 301,
+      "page_label_real": "295"
+    },
+    {
+      "qid": "progit-tag",
+      "pergunta": "How do annotated tags differ from lightweight tags in git tag?",
+      "consulta": "How do annotated tags differ from lightweight tags in git tag?",
+      "quote": "There is currently no option to push only lightweight tags, but if you use git push <remote> --follow-tags only annotated tags will be",
+      "full_passage": "There is currently no option to push only lightweight tags, but if you use git push <remote> --follow-tags only annotated tags will be pushed to the remote.",
+      "page_phys_real": 65,
+      "page_label_real": "59"
+    },
+    {
+      "qid": "progit-alias",
+      "pergunta": "How can you define a short alias for a git command?",
+      "consulta": "How can you define a short alias for a git command?",
+      "quote": "If you don’t want to type the entire text of each of the Git commands, you can easily set up an alias for each command using git",
+      "full_passage": "If you don’t want to type the entire text of each of the Git commands, you can easily set up an alias for each command using git config.",
+      "page_phys_real": 67,
+      "page_label_real": "61"
+    },
+    {
+      "qid": "progit-filter-branch",
+      "pergunta": "How can git filter-branch rewrite commits to remove a file from history?",
+      "consulta": "How can git filter-branch rewrite commits to remove a file from history?",
+      "quote": "Finally, you ask filter-branch to rewrite your history only from the 7b30847 commit up, because you know that is where this problem",
+      "full_passage": "Finally, you ask filter-branch to rewrite your history only from the 7b30847 commit up, because you know that is where this problem started.",
+      "page_phys_real": 452,
+      "page_label_real": "446"
+    },
+    {
+      "qid": "progit-archive",
+      "pergunta": "How does git archive export a project snapshot into tar or zip?",
+      "consulta": "How does git archive export a project snapshot into tar or zip?",
+      "quote": "Now, when you run git archive to create a tarball of your project, that directory won’t be included in the archive.",
+      "full_passage": "Now, when you run git archive to create a tarball of your project, that directory won’t be included in the archive.",
+      "page_phys_real": 359,
+      "page_label_real": "353"
+    },
+    {
+      "qid": "progit-gc",
+      "pergunta": "What does git gc do to pack loose objects in the repository?",
+      "consulta": "What does git gc do to pack loose objects in the repository?",
+      "quote": "$ GIT_TRACE_PERFORMANCE=true git gc 20:18:19.499676 trace.c:414 performance: 0.374835000 s: git command: 'git' 'pack-refs' '--all'",
+      "full_passage": "$ GIT_TRACE_PERFORMANCE=true git gc 20:18:19.499676 trace.c:414 performance: 0.374835000 s: git command: 'git' 'pack-refs' '--all' '--prune' 450",
+      "page_phys_real": 456,
+      "page_label_real": "450"
+    },
+    {
+      "qid": "progit-notes",
+      "pergunta": "How do git notes attach notes to commits without changing the commit object?",
+      "consulta": "How do git notes attach notes to commits without changing the commit object?",
+      "quote": "author remote-hg <> 1408066400 -0800 committer remote-hg <> 1408066400 -0800 Notes for master $ git ls-tree 1781c96...",
+      "full_passage": "author remote-hg <> 1408066400 -0800 committer remote-hg <> 1408066400 -0800 Notes for master $ git ls-tree 1781c96...",
+      "page_phys_real": 385,
+      "page_label_real": "379"
+    },
+    {
+      "qid": "progit-bundle",
+      "pergunta": "How can git bundle package commits for transfer without direct network access?",
+      "consulta": "How can git bundle package commits for transfer without direct network access?",
+      "quote": "We do that with the git bundle create command, giving it a filename we want our bundle to be and the range of commits we want to go",
+      "full_passage": "We do that with the git bundle create command, giving it a filename we want our bundle to be and the range of commits we want to go into it.",
+      "page_phys_real": 326,
+      "page_label_real": "320"
+    },
+    {
+      "qid": "progit-diff",
+      "pergunta": "How do you use git diff to compare two branches or commits?",
+      "consulta": "How do you use git diff to compare two branches or commits?",
+      "quote": "Git provides an easy way to check for this — before you commit, run git diff --check , which identifies possible whitespace errors and",
+      "full_passage": "Git provides an easy way to check for this — before you commit, run git diff --check , which identifies possible whitespace errors and lists them for you.",
+      "page_phys_real": 136,
+      "page_label_real": "130"
+    },
+    {
+      "qid": "progit-describe",
+      "pergunta": "How does git describe find the most recent tag reachable from a commit?",
+      "consulta": "How does git describe find the most recent tag reachable from a commit?",
+      "quote": "By default, the git describe command requires annotated tags (tags created with the -a or -s flag); if you want to take advantage of",
+      "full_passage": "By default, the git describe command requires annotated tags (tags created with the -a or -s flag); if you want to take advantage of lightweight (non-annotated) tags as well, add the --tags option to the command.",
+      "page_phys_real": 169,
+      "page_label_real": "163"
+    },
+    {
+      "qid": "progit-attributes",
+      "pergunta": "Where are gitattributes rules defined for pathnames in a directory?",
+      "consulta": "Where are gitattributes rules defined for pathnames in a directory?",
+      "quote": "Git Attributes Some of these settings can also be specified for a path, so that Git applies those settings only for a subdirectory or",
+      "full_passage": "Git Attributes Some of these settings can also be specified for a path, so that Git applies those settings only for a subdirectory or subset of files.",
+      "page_phys_real": 352,
+      "page_label_real": "346"
+    },
+    {
+      "qid": "progit-subtree",
+      "pergunta": "What is the difference between subtree merge and submodules for combining projects?",
+      "consulta": "What is the difference between subtree merge and submodules for combining projects?",
+      "quote": "Subtree Merging The idea of the subtree merge is that you have two projects, and one of the projects maps to a subdirectory of the",
+      "full_passage": "Subtree Merging The idea of the subtree merge is that you have two projects, and one of the projects maps to a subdirectory of the other one.",
+      "page_phys_real": 292,
+      "page_label_real": "286"
+    },
+    {
+      "qid": "progit-format-patch",
+      "pergunta": "How does git format-patch create patch files for email?",
+      "consulta": "How does git format-patch create patch files for email?",
+      "quote": "To apply a patch generated by format-patch, you use git am (the command is named am as it is used to \"apply a series of patches from a",
+      "full_passage": "To apply a patch generated by format-patch, you use git am (the command is named am as it is used to \"apply a series of patches from a mailbox\").",
+      "page_phys_real": 158,
+      "page_label_real": "152"
+    },
+    {
+      "qid": "progit-send-email",
+      "pergunta": "How can git send-email send patches to a mailing list?",
+      "consulta": "How can git send-email send patches to a mailing list?",
+      "quote": "We go through an example of contributing to a project by sending patches with the git send-email tool in Public Project over Email.",
+      "full_passage": "We go through an example of contributing to a project by sending patches with the git send-email tool in Public Project over Email.",
+      "page_phys_real": 496,
+      "page_label_real": "490"
+    },
+    {
+      "qid": "progit-fsck",
+      "pergunta": "What does git fsck check in the object database for corruption?",
+      "consulta": "What does git fsck check in the object database for corruption?",
+      "quote": "receive.fsckObjects Git is capable of making sure every object received during a push still matches its SHA-1 checksum and points to",
+      "full_passage": "receive.fsckObjects Git is capable of making sure every object received during a push still matches its SHA-1 checksum and points to valid objects.",
+      "page_phys_real": 351,
+      "page_label_real": "345"
+    },
+    {
+      "qid": "progit-cherry",
+      "pergunta": "What does git cherry show about commits present in one branch and missing in another?",
+      "consulta": "What does git cherry show about commits present in one branch and missing in another?",
+      "quote": "It determines a series of commits and then cherry-picks them one by one in the same order somewhere else.",
+      "full_passage": "It determines a series of commits and then cherry-picks them one by one in the same order somewhere else.",
+      "page_phys_real": 495,
+      "page_label_real": "489"
+    },
+    {
+      "qid": "progit-clean",
+      "pergunta": "How do you remove untracked files from the working tree with git clean?",
+      "consulta": "How do you remove untracked files from the working tree with git clean?",
+      "quote": "$ git clean -d -n Would remove test.o Would remove tmp/ By default, the git clean command will only remove untracked files that are",
+      "full_passage": "$ git clean -d -n Would remove test.o Would remove tmp/ By default, the git clean command will only remove untracked files that are not ignored.",
+      "page_phys_real": 241,
+      "page_label_real": "235"
+    },
+    {
+      "qid": "progit-restore",
+      "pergunta": "How do you discard unstaged changes to a tracked file with git restore?",
+      "consulta": "How do you discard unstaged changes to a tracked file with git restore?",
+      "quote": "(use \"git restore --staged <file>...\" to unstage) new file: README You can tell that it’s staged because it’s under the “Changes to be",
+      "full_passage": "(use \"git restore --staged <file>...\" to unstage) new file: README You can tell that it’s staged because it’s under the “Changes to be committed” heading.",
+      "page_phys_real": 36,
+      "page_label_real": "30"
+    },
+    {
+      "qid": "progit-switch",
+      "pergunta": "How do you create and switch to a new branch using git switch?",
+      "consulta": "How do you create and switch to a new branch using git switch?",
+      "quote": "Both of those changes are isolated in separate branches: you can switch back and forth between the branches and merge them together",
+      "full_passage": "Both of those changes are isolated in separate branches: you can switch back and forth between the branches and merge them together when you’re ready.",
+      "page_phys_real": 74,
+      "page_label_real": "68"
+    },
+    {
+      "qid": "progit-push",
+      "pergunta": "What does git push with force-with-lease protect against when updating a remote branch?",
+      "consulta": "What does git push with force-with-lease protect against when updating a remote branch?",
+      "quote": "The simple option is to go into each submodule and manually push to the remotes to make sure they’re externally available and then try",
+      "full_passage": "The simple option is to go into each submodule and manually push to the remotes to make sure they’re externally available and then try this push again.",
+      "page_phys_real": 316,
+      "page_label_real": "310"
+    },
+    {
+      "qid": "progit-fetch",
+      "pergunta": "How does git fetch update remote-tracking branches without merging?",
+      "consulta": "How does git fetch update remote-tracking branches without merging?",
+      "quote": "Local and remote work can diverge To synchronize your work with a given remote, you run a git fetch <remote> command (in our case, git",
+      "full_passage": "Local and remote work can diverge To synchronize your work with a given remote, you run a git fetch <remote> command (in our case, git fetch origin ).",
+      "page_phys_real": 94,
+      "page_label_real": "88"
+    },
+    {
+      "qid": "progit-merge",
+      "pergunta": "What is a fast-forward merge in Git and when does it happen?",
+      "consulta": "What is a fast-forward merge in Git and when does it happen?",
+      "quote": "Other Types of Merges So far we’ve covered the normal merge of two branches, normally handled with what is called the “recursive”",
+      "full_passage": "Other Types of Merges So far we’ve covered the normal merge of two branches, normally handled with what is called the “recursive” strategy of merging.",
+      "page_phys_real": 291,
+      "page_label_real": "285"
+    },
+    {
+      "qid": "progit-revert",
+      "pergunta": "How does git revert undo a commit by creating a new commit?",
+      "consulta": "How does git revert undo a commit by creating a new commit?",
+      "quote": "If we run git commit now, it will record a change that reverts that file back to v1, even though we never actually had it in our",
+      "full_passage": "If we run git commit now, it will record a change that reverts that file back to v1, even though we never actually had it in our working directory again.",
+      "page_phys_real": 272,
+      "page_label_real": "266"
+    },
+    {
+      "qid": "progit-reset",
+      "pergunta": "What is the difference between git reset soft and hard modes?",
+      "consulta": "What is the difference between git reset soft and hard modes?",
+      "quote": "If for some reason you just want to start over, you can also run git reset --hard HEAD , and your repository will be back to the last",
+      "full_passage": "If for some reason you just want to start over, you can also run git reset --hard HEAD , and your repository will be back to the last committed state.",
+      "page_phys_real": 280,
+      "page_label_real": "274"
+    },
+    {
+      "qid": "progit-rm",
+      "pergunta": "How do you untrack a file with git rm without deleting it from disk?",
+      "consulta": "How do you untrack a file with git rm without deleting it from disk?",
+      "quote": "$ cat hello.rb #! /usr/bin/env ruby def hello puts 'hola mundo' end We have re-resolved the file automatically using the rerere cached",
+      "full_passage": "$ cat hello.rb #! /usr/bin/env ruby def hello puts 'hola mundo' end We have re-resolved the file automatically using the rerere cached resolution.",
+      "page_phys_real": 300,
+      "page_label_real": "294"
+    },
+    {
+      "qid": "progit-mv",
+      "pergunta": "How do you rename a tracked file in Git history with git mv?",
+      "consulta": "How do you rename a tracked file in Git history with git mv?",
+      "quote": "If you want to rename a file in Git, you can run something like: $ git mv file_from file_to and it works fine.",
+      "full_passage": "If you want to rename a file in Git, you can run something like: $ git mv file_from file_to and it works fine.",
+      "page_phys_real": 45,
+      "page_label_real": "39"
+    },
+    {
+      "qid": "progit-config",
+      "pergunta": "How do you set your user name and email globally in git config?",
+      "consulta": "How do you set your user name and email globally in git config?",
+      "quote": "Just configure your project settings, user mappings, and branches using a configuration file (as discussed in Git Fusion), and clone",
+      "full_passage": "Just configure your project settings, user mappings, and branches using a configuration file (as discussed in Git Fusion), and clone the repository.",
+      "page_phys_real": 410,
+      "page_label_real": "404"
+    },
+    {
+      "qid": "progit-init",
+      "pergunta": "How do you create a brand new repository in an existing directory with git init?",
+      "consulta": "How do you create a brand new repository in an existing directory with git init?",
+      "quote": "By the end of the chapter, you should be able to configure and initialize a repository, begin and stop tracking files, and stage and",
+      "full_passage": "By the end of the chapter, you should be able to configure and initialize a repository, begin and stop tracking files, and stage and commit changes.",
+      "page_phys_real": 32,
+      "page_label_real": "26"
+    },
+    {
+      "qid": "progit-status",
+      "pergunta": "What information does git status show about staged and unstaged changes?",
+      "consulta": "What information does git status show about staged and unstaged changes?",
+      "quote": "In this case, let’s say that the last time you ran git status, you saw that everything was staged, so you’re ready to commit your",
+      "full_passage": "In this case, let’s say that the last time you ran git status, you saw that everything was staged, so you’re ready to commit your changes.",
+      "page_phys_real": 42,
+      "page_label_real": "36"
+    },
+    {
+      "qid": "progit-checkout",
+      "pergunta": "How do you restore a file to an earlier version using git checkout?",
+      "consulta": "How do you restore a file to an earlier version using git checkout?",
+      "quote": "First, unlike reset --hard, checkout is working-directory safe; it will check to make sure it’s not blowing away files that have",
+      "full_passage": "First, unlike reset --hard, checkout is working-directory safe; it will check to make sure it’s not blowing away files that have changes to them.",
+      "page_phys_real": 276,
+      "page_label_real": "270"
+    }
+  ]
+}

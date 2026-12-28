@@ -1,0 +1,8 @@
+vendor/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.pdf
+cache_sa/*.json
+results/*.png
+.DS_Store

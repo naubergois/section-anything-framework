@@ -1,0 +1,10 @@
+{
+  "pdf": "data/sinteticos/edital.pdf",
+  "ok": true,
+  "problemas": [],
+  "detalhes": {
+    "trecho_encontrado_na_faixa_fisica_citada": true,
+    "pagina_fisica_exata_do_trecho": 1
+  },
+  "instrucao_para_o_auditor": "Abra no visualizador a PAGINA FISICA 1 (posicao no arquivo PDF) (pagina sem numero impresso legivel)."
+}

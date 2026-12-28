@@ -1,0 +1,690 @@
+{
+  "gerado_em": "2026-12-28 16:18:46",
+  "biblioteca_base": "section-anything 0.1.29 (modo free, page_workers=1, US$ 0) + framework local section_pagemap 0.2.0",
+  "bm25": "BM25 proprio deterministico (k1=1.5, b=0.75, tokenizador [a-z0-9]{2,}), mesma implementacao e mesmo texto base para todos os bracos",
+  "n_pdfs": 5,
+  "por_pdf": {
+    "edital": {
+      "pdf": "/Volumes/NAUBER/pesquisas-borda/section-anything-framework/data/sinteticos/edital.pdf",
+      "origem": "sintetico_publico_br",
+      "n_paginas": 74,
+      "n_perguntas_validas": 250,
+      "n_secoes_lib": 254,
+      "n_chunks_sections_lib": 254,
+      "n_rotulos_divergentes_da_fisica": 73,
+      "n_rotulos_impressos_ambiguos": 7,
+      "tem_pagelabels_oficial_pdf": false,
+      "segmentacao_tempo_s": 0.003
+    },
+    "auditoria": {
+      "pdf": "/Volumes/NAUBER/pesquisas-borda/section-anything-framework/data/sinteticos/auditoria.pdf",
+      "origem": "sintetico_publico_br",
+      "n_paginas": 75,
+      "n_perguntas_validas": 250,
+      "n_secoes_lib": 254,
+      "n_chunks_sections_lib": 254,
+      "n_rotulos_divergentes_da_fisica": 74,
+      "n_rotulos_impressos_ambiguos": 7,
+      "tem_pagelabels_oficial_pdf": false,
+      "segmentacao_tempo_s": 0.003
+    },
+    "contrato": {
+      "pdf": "/Volumes/NAUBER/pesquisas-borda/section-anything-framework/data/sinteticos/contrato.pdf",
+      "origem": "sintetico_publico_br",
+      "n_paginas": 74,
+      "n_perguntas_validas": 250,
+      "n_secoes_lib": 254,
+      "n_chunks_sections_lib": 254,
+      "n_rotulos_divergentes_da_fisica": 73,
+      "n_rotulos_impressos_ambiguos": 7,
+      "tem_pagelabels_oficial_pdf": false,
+      "segmentacao_tempo_s": 0.003
+    },
+    "diario_oficial": {
+      "pdf": "/Volumes/NAUBER/pesquisas-borda/section-anything-framework/data/sinteticos/diario_oficial.pdf",
+      "origem": "sintetico_publico_br",
+      "n_paginas": 74,
+      "n_perguntas_validas": 250,
+      "n_secoes_lib": 254,
+      "n_chunks_sections_lib": 254,
+      "n_rotulos_divergentes_da_fisica": 72,
+      "n_rotulos_impressos_ambiguos": 7,
+      "tem_pagelabels_oficial_pdf": false,
+      "segmentacao_tempo_s": 0.003
+    },
+    "progit_real_501p": {
+      "pdf": "/Volumes/NAUBER/pesquisas-borda/section-anything-framework/data/progit.pdf",
+      "origem": "pdf_publico_real",
+      "n_paginas": 501,
+      "n_perguntas_validas": 40,
+      "n_secoes_lib": 543,
+      "n_chunks_sections_lib": 758,
+      "n_rotulos_divergentes_da_fisica": 501,
+      "n_rotulos_impressos_ambiguos": 0,
+      "tem_pagelabels_oficial_pdf": true,
+      "segmentacao_tempo_s": 0.012
+    }
+  },
+  "agregados": {
+    "sinteticos_br": {
+      "texto_com_titulo": {
+        "fixed": {
+          "n_consultas": 1000,
+          "trecho_quote_top1_pct": 73.9,
+          "passagem_full_top1_pct": 71.6,
+          "passagem_full_top5_pct": 92.4,
+          "faixa_fisica_cobre_gabarito_pct": 83.9,
+          "primeira_pagina_fisica_exata_pct": 57.3,
+          "abre_direta_contem_quote_pct": 57.3,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 1.598,
+          "passos_medios_busca_indice_impresso": 42.88,
+          "retrieval_ms_medio": 0.1335,
+          "context_chars_medio": 1997.9
+        },
+        "fixed_pagemap": {
+          "n_consultas": 1000,
+          "trecho_quote_top1_pct": 73.9,
+          "passagem_full_top1_pct": 71.6,
+          "passagem_full_top5_pct": 92.4,
+          "faixa_fisica_cobre_gabarito_pct": 83.9,
+          "primeira_pagina_fisica_exata_pct": 57.3,
+          "abre_direta_contem_quote_pct": 57.3,
+          "cita_rotulo_impresso_correto_pct": 57.3,
+          "par_exato_primeira_pagina_pct": 57.3,
+          "largura_media_faixa_paginas": 1.598,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.1336,
+          "context_chars_medio": 1997.9
+        },
+        "sections": {
+          "n_consultas": 1000,
+          "trecho_quote_top1_pct": 79.9,
+          "passagem_full_top1_pct": 79.9,
+          "passagem_full_top5_pct": 87.9,
+          "faixa_fisica_cobre_gabarito_pct": 83.1,
+          "primeira_pagina_fisica_exata_pct": 82.7,
+          "abre_direta_contem_quote_pct": 82.7,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 1.166,
+          "passos_medios_busca_indice_impresso": 41.51,
+          "retrieval_ms_medio": 0.2339,
+          "context_chars_medio": 714.2
+        },
+        "sections_pagemap": {
+          "n_consultas": 1000,
+          "trecho_quote_top1_pct": 79.9,
+          "passagem_full_top1_pct": 79.9,
+          "passagem_full_top5_pct": 87.9,
+          "faixa_fisica_cobre_gabarito_pct": 83.1,
+          "primeira_pagina_fisica_exata_pct": 82.7,
+          "abre_direta_contem_quote_pct": 82.7,
+          "cita_rotulo_impresso_correto_pct": 82.7,
+          "par_exato_primeira_pagina_pct": 82.7,
+          "largura_media_faixa_paginas": 1.166,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.2407,
+          "context_chars_medio": 714.2
+        }
+      },
+      "text": {
+        "fixed": {
+          "n_consultas": 1000,
+          "trecho_quote_top1_pct": 73.9,
+          "passagem_full_top1_pct": 71.6,
+          "passagem_full_top5_pct": 92.4,
+          "faixa_fisica_cobre_gabarito_pct": 83.9,
+          "primeira_pagina_fisica_exata_pct": 57.3,
+          "abre_direta_contem_quote_pct": 57.3,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 1.598,
+          "passos_medios_busca_indice_impresso": 42.88,
+          "retrieval_ms_medio": 0.1334,
+          "context_chars_medio": 1997.9
+        },
+        "fixed_pagemap": {
+          "n_consultas": 1000,
+          "trecho_quote_top1_pct": 73.9,
+          "passagem_full_top1_pct": 71.6,
+          "passagem_full_top5_pct": 92.4,
+          "faixa_fisica_cobre_gabarito_pct": 83.9,
+          "primeira_pagina_fisica_exata_pct": 57.3,
+          "abre_direta_contem_quote_pct": 57.3,
+          "cita_rotulo_impresso_correto_pct": 57.3,
+          "par_exato_primeira_pagina_pct": 57.3,
+          "largura_media_faixa_paginas": 1.598,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.1329,
+          "context_chars_medio": 1997.9
+        },
+        "sections": {
+          "n_consultas": 1000,
+          "trecho_quote_top1_pct": 83.7,
+          "passagem_full_top1_pct": 83.7,
+          "passagem_full_top5_pct": 87.8,
+          "faixa_fisica_cobre_gabarito_pct": 87.9,
+          "primeira_pagina_fisica_exata_pct": 87.5,
+          "abre_direta_contem_quote_pct": 87.5,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 1.17,
+          "passos_medios_busca_indice_impresso": 40.44,
+          "retrieval_ms_medio": 0.2389,
+          "context_chars_medio": 713.3
+        },
+        "sections_pagemap": {
+          "n_consultas": 1000,
+          "trecho_quote_top1_pct": 83.7,
+          "passagem_full_top1_pct": 83.7,
+          "passagem_full_top5_pct": 87.8,
+          "faixa_fisica_cobre_gabarito_pct": 87.9,
+          "primeira_pagina_fisica_exata_pct": 87.5,
+          "abre_direta_contem_quote_pct": 87.5,
+          "cita_rotulo_impresso_correto_pct": 87.5,
+          "par_exato_primeira_pagina_pct": 87.5,
+          "largura_media_faixa_paginas": 1.17,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.235,
+          "context_chars_medio": 713.3
+        }
+      }
+    },
+    "progit_real": {
+      "texto_com_titulo": {
+        "fixed": {
+          "n_consultas": 40,
+          "trecho_quote_top1_pct": 22.5,
+          "passagem_full_top1_pct": 22.5,
+          "passagem_full_top5_pct": 50.0,
+          "faixa_fisica_cobre_gabarito_pct": 27.5,
+          "primeira_pagina_fisica_exata_pct": 12.5,
+          "abre_direta_contem_quote_pct": 12.5,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 2.05,
+          "passos_medios_busca_indice_impresso": 271.73,
+          "retrieval_ms_medio": 0.2854,
+          "context_chars_medio": 2000.0
+        },
+        "fixed_pagemap": {
+          "n_consultas": 40,
+          "trecho_quote_top1_pct": 22.5,
+          "passagem_full_top1_pct": 22.5,
+          "passagem_full_top5_pct": 50.0,
+          "faixa_fisica_cobre_gabarito_pct": 27.5,
+          "primeira_pagina_fisica_exata_pct": 12.5,
+          "abre_direta_contem_quote_pct": 12.5,
+          "cita_rotulo_impresso_correto_pct": 12.5,
+          "par_exato_primeira_pagina_pct": 12.5,
+          "largura_media_faixa_paginas": 2.05,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.2853,
+          "context_chars_medio": 2000.0
+        },
+        "sections": {
+          "n_consultas": 40,
+          "trecho_quote_top1_pct": 15.0,
+          "passagem_full_top1_pct": 15.0,
+          "passagem_full_top5_pct": 37.5,
+          "faixa_fisica_cobre_gabarito_pct": 20.0,
+          "primeira_pagina_fisica_exata_pct": 15.0,
+          "abre_direta_contem_quote_pct": 15.0,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 1.575,
+          "passos_medios_busca_indice_impresso": 265.1,
+          "retrieval_ms_medio": 0.4348,
+          "context_chars_medio": 1251.9
+        },
+        "sections_pagemap": {
+          "n_consultas": 40,
+          "trecho_quote_top1_pct": 15.0,
+          "passagem_full_top1_pct": 15.0,
+          "passagem_full_top5_pct": 37.5,
+          "faixa_fisica_cobre_gabarito_pct": 20.0,
+          "primeira_pagina_fisica_exata_pct": 15.0,
+          "abre_direta_contem_quote_pct": 15.0,
+          "cita_rotulo_impresso_correto_pct": 15.0,
+          "par_exato_primeira_pagina_pct": 15.0,
+          "largura_media_faixa_paginas": 1.575,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.4277,
+          "context_chars_medio": 1251.9
+        }
+      },
+      "text": {
+        "fixed": {
+          "n_consultas": 40,
+          "trecho_quote_top1_pct": 22.5,
+          "passagem_full_top1_pct": 22.5,
+          "passagem_full_top5_pct": 50.0,
+          "faixa_fisica_cobre_gabarito_pct": 27.5,
+          "primeira_pagina_fisica_exata_pct": 12.5,
+          "abre_direta_contem_quote_pct": 12.5,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 2.05,
+          "passos_medios_busca_indice_impresso": 271.73,
+          "retrieval_ms_medio": 0.2891,
+          "context_chars_medio": 2000.0
+        },
+        "fixed_pagemap": {
+          "n_consultas": 40,
+          "trecho_quote_top1_pct": 22.5,
+          "passagem_full_top1_pct": 22.5,
+          "passagem_full_top5_pct": 50.0,
+          "faixa_fisica_cobre_gabarito_pct": 27.5,
+          "primeira_pagina_fisica_exata_pct": 12.5,
+          "abre_direta_contem_quote_pct": 12.5,
+          "cita_rotulo_impresso_correto_pct": 12.5,
+          "par_exato_primeira_pagina_pct": 12.5,
+          "largura_media_faixa_paginas": 2.05,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.29,
+          "context_chars_medio": 2000.0
+        },
+        "sections": {
+          "n_consultas": 40,
+          "trecho_quote_top1_pct": 20.0,
+          "passagem_full_top1_pct": 17.5,
+          "passagem_full_top5_pct": 42.5,
+          "faixa_fisica_cobre_gabarito_pct": 25.0,
+          "primeira_pagina_fisica_exata_pct": 15.0,
+          "abre_direta_contem_quote_pct": 15.0,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 1.725,
+          "passos_medios_busca_indice_impresso": 250.12,
+          "retrieval_ms_medio": 0.4195,
+          "context_chars_medio": 1358.2
+        },
+        "sections_pagemap": {
+          "n_consultas": 40,
+          "trecho_quote_top1_pct": 20.0,
+          "passagem_full_top1_pct": 17.5,
+          "passagem_full_top5_pct": 42.5,
+          "faixa_fisica_cobre_gabarito_pct": 25.0,
+          "primeira_pagina_fisica_exata_pct": 15.0,
+          "abre_direta_contem_quote_pct": 15.0,
+          "cita_rotulo_impresso_correto_pct": 15.0,
+          "par_exato_primeira_pagina_pct": 15.0,
+          "largura_media_faixa_paginas": 1.725,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.4144,
+          "context_chars_medio": 1358.2
+        }
+      }
+    },
+    "todos": {
+      "texto_com_titulo": {
+        "fixed": {
+          "n_consultas": 1040,
+          "trecho_quote_top1_pct": 71.92,
+          "passagem_full_top1_pct": 69.71,
+          "passagem_full_top5_pct": 90.77,
+          "faixa_fisica_cobre_gabarito_pct": 81.73,
+          "primeira_pagina_fisica_exata_pct": 55.58,
+          "abre_direta_contem_quote_pct": 55.58,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 1.615,
+          "passos_medios_busca_indice_impresso": 51.68,
+          "retrieval_ms_medio": 0.1394,
+          "context_chars_medio": 1997.9
+        },
+        "fixed_pagemap": {
+          "n_consultas": 1040,
+          "trecho_quote_top1_pct": 71.92,
+          "passagem_full_top1_pct": 69.71,
+          "passagem_full_top5_pct": 90.77,
+          "faixa_fisica_cobre_gabarito_pct": 81.73,
+          "primeira_pagina_fisica_exata_pct": 55.58,
+          "abre_direta_contem_quote_pct": 55.58,
+          "cita_rotulo_impresso_correto_pct": 55.58,
+          "par_exato_primeira_pagina_pct": 55.58,
+          "largura_media_faixa_paginas": 1.615,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.1395,
+          "context_chars_medio": 1997.9
+        },
+        "sections": {
+          "n_consultas": 1040,
+          "trecho_quote_top1_pct": 77.4,
+          "passagem_full_top1_pct": 77.4,
+          "passagem_full_top5_pct": 85.96,
+          "faixa_fisica_cobre_gabarito_pct": 80.67,
+          "primeira_pagina_fisica_exata_pct": 80.1,
+          "abre_direta_contem_quote_pct": 80.1,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 1.182,
+          "passos_medios_busca_indice_impresso": 50.11,
+          "retrieval_ms_medio": 0.2416,
+          "context_chars_medio": 734.9
+        },
+        "sections_pagemap": {
+          "n_consultas": 1040,
+          "trecho_quote_top1_pct": 77.4,
+          "passagem_full_top1_pct": 77.4,
+          "passagem_full_top5_pct": 85.96,
+          "faixa_fisica_cobre_gabarito_pct": 80.67,
+          "primeira_pagina_fisica_exata_pct": 80.1,
+          "abre_direta_contem_quote_pct": 80.1,
+          "cita_rotulo_impresso_correto_pct": 80.1,
+          "par_exato_primeira_pagina_pct": 80.1,
+          "largura_media_faixa_paginas": 1.182,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.2479,
+          "context_chars_medio": 734.9
+        }
+      },
+      "text": {
+        "fixed": {
+          "n_consultas": 1040,
+          "trecho_quote_top1_pct": 71.92,
+          "passagem_full_top1_pct": 69.71,
+          "passagem_full_top5_pct": 90.77,
+          "faixa_fisica_cobre_gabarito_pct": 81.73,
+          "primeira_pagina_fisica_exata_pct": 55.58,
+          "abre_direta_contem_quote_pct": 55.58,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 1.615,
+          "passos_medios_busca_indice_impresso": 51.68,
+          "retrieval_ms_medio": 0.1394,
+          "context_chars_medio": 1997.9
+        },
+        "fixed_pagemap": {
+          "n_consultas": 1040,
+          "trecho_quote_top1_pct": 71.92,
+          "passagem_full_top1_pct": 69.71,
+          "passagem_full_top5_pct": 90.77,
+          "faixa_fisica_cobre_gabarito_pct": 81.73,
+          "primeira_pagina_fisica_exata_pct": 55.58,
+          "abre_direta_contem_quote_pct": 55.58,
+          "cita_rotulo_impresso_correto_pct": 55.58,
+          "par_exato_primeira_pagina_pct": 55.58,
+          "largura_media_faixa_paginas": 1.615,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.139,
+          "context_chars_medio": 1997.9
+        },
+        "sections": {
+          "n_consultas": 1040,
+          "trecho_quote_top1_pct": 81.25,
+          "passagem_full_top1_pct": 81.15,
+          "passagem_full_top5_pct": 86.06,
+          "faixa_fisica_cobre_gabarito_pct": 85.48,
+          "primeira_pagina_fisica_exata_pct": 84.71,
+          "abre_direta_contem_quote_pct": 84.71,
+          "cita_rotulo_impresso_correto_pct": 0.0,
+          "par_exato_primeira_pagina_pct": 0.0,
+          "largura_media_faixa_paginas": 1.191,
+          "passos_medios_busca_indice_impresso": 48.5,
+          "retrieval_ms_medio": 0.2458,
+          "context_chars_medio": 738.1
+        },
+        "sections_pagemap": {
+          "n_consultas": 1040,
+          "trecho_quote_top1_pct": 81.25,
+          "passagem_full_top1_pct": 81.15,
+          "passagem_full_top5_pct": 86.06,
+          "faixa_fisica_cobre_gabarito_pct": 85.48,
+          "primeira_pagina_fisica_exata_pct": 84.71,
+          "abre_direta_contem_quote_pct": 84.71,
+          "cita_rotulo_impresso_correto_pct": 84.71,
+          "par_exato_primeira_pagina_pct": 84.71,
+          "largura_media_faixa_paginas": 1.191,
+          "passos_medios_busca_indice_impresso": 1.0,
+          "retrieval_ms_medio": 0.2419,
+          "context_chars_medio": 738.1
+        }
+      }
+    }
+  },
+  "contraste_isolamento_causal_macro_pdf": {
+    "texto_com_titulo": {
+      "passagem_full_top1_pct": {
+        "unidade": "pp",
+        "media_macro_por_pdf": {
+          "fixed": 61.78,
+          "fixed_pagemap": 61.78,
+          "sections": 66.92,
+          "sections_pagemap": 66.92
+        },
+        "sections_pagemap_menos_fixed_pagemap_pp_com_IC95": [
+          5.14,
+          [
+            -2.42,
+            14.24
+          ]
+        ],
+        "sections_pagemap_menos_sections_pp_com_IC95": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "primeira_pagina_fisica_exata_pct": {
+        "unidade": "pp",
+        "media_macro_por_pdf": {
+          "fixed": 48.34,
+          "fixed_pagemap": 48.34,
+          "sections": 69.16,
+          "sections_pagemap": 69.16
+        },
+        "sections_pagemap_menos_fixed_pagemap_pp_com_IC95": [
+          20.82,
+          [
+            10.14,
+            30.56
+          ]
+        ],
+        "sections_pagemap_menos_sections_pp_com_IC95": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "abre_direta_contem_quote_pct": {
+        "unidade": "pp",
+        "media_macro_por_pdf": {
+          "fixed": 48.34,
+          "fixed_pagemap": 48.34,
+          "sections": 69.16,
+          "sections_pagemap": 69.16
+        },
+        "sections_pagemap_menos_fixed_pagemap_pp_com_IC95": [
+          20.82,
+          [
+            10.14,
+            30.56
+          ]
+        ],
+        "sections_pagemap_menos_sections_pp_com_IC95": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "par_exato_primeira_pagina_pct": {
+        "unidade": "pp",
+        "media_macro_por_pdf": {
+          "fixed": 0.0,
+          "fixed_pagemap": 48.34,
+          "sections": 0.0,
+          "sections_pagemap": 69.16
+        },
+        "sections_pagemap_menos_fixed_pagemap_pp_com_IC95": [
+          20.82,
+          [
+            10.14,
+            30.56
+          ]
+        ],
+        "sections_pagemap_menos_sections_pp_com_IC95": [
+          69.16,
+          [
+            41.88,
+            83.76
+          ]
+        ]
+      },
+      "largura_media_faixa_paginas": {
+        "unidade": "paginas",
+        "media_macro_por_pdf": {
+          "fixed": 1.688,
+          "fixed_pagemap": 1.688,
+          "sections": 1.248,
+          "sections_pagemap": 1.248
+        },
+        "sections_pagemap_menos_fixed_pagemap_paginas_com_IC95": [
+          -0.441,
+          [
+            -0.508,
+            -0.37
+          ]
+        ],
+        "sections_pagemap_menos_sections_paginas_com_IC95": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "text": {
+      "passagem_full_top1_pct": {
+        "unidade": "pp",
+        "media_macro_por_pdf": {
+          "fixed": 61.78,
+          "fixed_pagemap": 61.78,
+          "sections": 70.46,
+          "sections_pagemap": 70.46
+        },
+        "sections_pagemap_menos_fixed_pagemap_pp_com_IC95": [
+          8.68,
+          [
+            0.24,
+            18.96
+          ]
+        ],
+        "sections_pagemap_menos_sections_pp_com_IC95": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "primeira_pagina_fisica_exata_pct": {
+        "unidade": "pp",
+        "media_macro_por_pdf": {
+          "fixed": 48.34,
+          "fixed_pagemap": 48.34,
+          "sections": 73.0,
+          "sections_pagemap": 73.0
+        },
+        "sections_pagemap_menos_fixed_pagemap_pp_com_IC95": [
+          24.66,
+          [
+            12.06,
+            35.52
+          ]
+        ],
+        "sections_pagemap_menos_sections_pp_com_IC95": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "abre_direta_contem_quote_pct": {
+        "unidade": "pp",
+        "media_macro_por_pdf": {
+          "fixed": 48.34,
+          "fixed_pagemap": 48.34,
+          "sections": 73.0,
+          "sections_pagemap": 73.0
+        },
+        "sections_pagemap_menos_fixed_pagemap_pp_com_IC95": [
+          24.66,
+          [
+            11.9,
+            35.52
+          ]
+        ],
+        "sections_pagemap_menos_sections_pp_com_IC95": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "par_exato_primeira_pagina_pct": {
+        "unidade": "pp",
+        "media_macro_por_pdf": {
+          "fixed": 0.0,
+          "fixed_pagemap": 48.34,
+          "sections": 0.0,
+          "sections_pagemap": 73.0
+        },
+        "sections_pagemap_menos_fixed_pagemap_pp_com_IC95": [
+          24.66,
+          [
+            12.38,
+            35.84
+          ]
+        ],
+        "sections_pagemap_menos_sections_pp_com_IC95": [
+          73.0,
+          [
+            43.96,
+            88.96
+          ]
+        ]
+      },
+      "largura_media_faixa_paginas": {
+        "unidade": "paginas",
+        "media_macro_por_pdf": {
+          "fixed": 1.688,
+          "fixed_pagemap": 1.688,
+          "sections": 1.281,
+          "sections_pagemap": 1.281
+        },
+        "sections_pagemap_menos_fixed_pagemap_paginas_com_IC95": [
+          -0.407,
+          [
+            -0.482,
+            -0.333
+          ]
+        ],
+        "sections_pagemap_menos_sections_paginas_com_IC95": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    }
+  },
+  "nota_metodologica_custos": [
+    "passos_busca_indice_impresso NAO e cronometro de humano real: e numero objetivo de paginas percorridas em varredura sequencial de rodape para achar o primeiro rotulo impresso igual ao numero citado (com pagemap, par explicito O(1) = 1 unidade). Cronometro humano real fica como estudo complementar com auditores.",
+    "Variante 'texto_com_titulo' usa heading_path prefixado nos bracos sections* (como pref_text da biblioteca) e so texto nos bracos fixed*; variante 'text' usa somente texto puro em todos os bracos para ablacao.",
+    "Contraste sections_pagemap - fixed_pagemap isola efeito de secoes com o MESMO mapeamento fisico-impresso; sections_pagemap - sections isola efeito do mapa mantendo secoes."
+  ],
+  "tempo_total_s": 8.14
+}
